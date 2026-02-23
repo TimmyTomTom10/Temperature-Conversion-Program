@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Conversion Program</title>
+    <link rel="stylesheet" href="temperatureconversionprogram.css">
+</head>
+<body>
+
+    <div id="container">
+        <h1 id="header1">Temperature</h1>
+        <h1 id="header2">Conversion:</h1>
+        <br>
+        <p id="instruct">Input Temperature:</p>
+        <input type="number" id="tempInput" min="0" max="99">
+        <br>
+        
+        <div id="conversionChoice">
+            <input type="radio" id="CtoF" value="CtoF" name="conversion">
+            <label for="CtoF">Celcius -> Fahrenheit</label>
+            <br>
+            <input type="radio" id="FtoC" value="FtoC" name="conversion">
+            <label for="FtoC">Fahrenheit -> Celcius</label>
+            <br>
+        </div>
+        <br>
+        <button id="submit">Submit</button>
+            <h3 id="tempOutput">0</h3>
+   
+
+    </div>
+
+    <script src="temperatureconversionprogram.js"></script>
+</body>
+</html>
